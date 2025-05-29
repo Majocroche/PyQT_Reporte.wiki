@@ -8,7 +8,7 @@
 
 ---
 
-#### En este proyecto se va a desarrollar una aplicación utilizando Python y PyQt5 que permita al usuario interactuar con objetos gráficos. Estos objetos le permitirán al usuario generar un archivo de texto con el nombre y contenido que desee. Posteriormente, basándose en el texto ingresado, se analizarán el número de vocales y consonantes de dicho archivo.
+En este proyecto se va a desarrollar una aplicación utilizando Python y PyQt5 que permita al usuario interactuar con objetos gráficos. Estos objetos le permitirán al usuario generar un archivo de texto con el nombre y contenido que desee. Posteriormente, basándose en el texto ingresado, se analizarán el número de vocales y consonantes de dicho archivo.
 
 ---
 ### Materiales:
