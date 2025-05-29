@@ -4,4 +4,6 @@ Al Ejecutar el codigo de python desde el dispositivo RaspberryPi, logramos visua
 ![Image](https://github.com/user-attachments/assets/f6eb2a13-de6b-4d1d-bc67-c1e080f034cc)
 
 
-Con esto, logramos llegar al resultado esperado, con algunas complicaciones en los tipos de items que se utilizan en Qt designer
+Con esto, logramos llegar al resultado esperado, en los cuales logramos escribir el nombre del archivo a crear, e indicando el numero de vocales y consonantes previamente escritas en la caja de texto de la ventana.
+
+Finalmente con algunas complicaciones en los tipos de items que se utilizan en Qt designer.
