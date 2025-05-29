@@ -1,6 +1,6 @@
 ## Diseño de interfaz gráfica
-**Objetivo:** Crear una interfaz gráfica que permite una interacción entre el usuario y el programa.
-
+### **Objetivo:** Crear una interfaz gráfica que permite una interacción entre el usuario y el programa.
+---
 * **Entradas:**
     * Nombre del archivo.
     * Texto a escribir en el archivo creado.
@@ -13,9 +13,11 @@
 * Condiciones de operación:
     * El programa distingue letras vocales o consonantes sin importar si son mayúsculas y/o minúsculas.
 
-
-
-**Estrategia de diseño:**
+---
+### **Estrategia de diseño:**
 1. Crear la interfaz gráfica con ayuda de Qt Designer.
 2. Convertir el archivo generado por el programa a Python.
  
+---
+
+### Código
