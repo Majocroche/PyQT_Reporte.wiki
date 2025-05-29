@@ -2,7 +2,7 @@
 ---
 #### Elementos importantes: 
 * Un punto fundamental para esta práctica es la instalación de las librerías ya mencionadas, ya que esto nos permite poder diseñar una interfaz y modificarla desde un archivo de Python para que cada uno de los elementos de esta interfaz realice una operación en específica.
-* Para esta práctica fue necesario un buen diseño de la interfaz en Qt Designer para que al pasarla al código de Python no hubiera errores y se mostraran los resultados en el botón o en la etiqueta de texto adecuada de la pantalla.
+* Para esta práctica fue necesario un buen diseño de la interfaz en Qt Designer para que al pasarla al código de Python no hubiera errores y se mostraran los resultados en el botón o en la etiqueta de texto adecuada.
 
 #### ¿Qué se podría hacer para modificar los resultados?
 * Para modificar los resultados se podría modificar el diseño de la interfaz elaborada en Qt Designer para pedirle más entradas al usuario como por ejemplo si desea contar las vocales y consonantes de todas las líneas del archivo. 
