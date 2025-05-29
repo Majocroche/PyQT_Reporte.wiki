@@ -11,7 +11,10 @@
     * Archivo `.txt` con el nombre que da el usuario.
 
 * Condiciones de operación:
-    * IDK
+    * El programa distingue letras vocales o consonantes sin importar si son mayúsculas y/o minúsculas.
+
+
+
 **Estrategia de diseño:**
 1. Crear la interfaz gráfica con ayuda de Qt Designer.
 2. Convertir el archivo generado por el programa a Python.
