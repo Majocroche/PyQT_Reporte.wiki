@@ -1,5 +1,6 @@
 ## Diseño de interfaz gráfica
-### **Objetivo:** Crear una interfaz gráfica que permite una interacción entre el usuario y el programa.
+**Objetivo:** Crear una interfaz gráfica que permite una interacción entre el usuario y el programa.
+
 ---
 * **Entradas:**
     * Nombre del archivo.
