@@ -16,7 +16,7 @@ Al Ejecutar el codigo de python desde el dispositivo RaspberryPi, logramos visua
 
 
 ## Posibles errores y ajustes
-**1. No utilizar los items correctos para la creación de la ventana de Qt designer **
+**1. No utilizar los items correctos para la creación de la ventana de Qt designer**
 * Error: Cuando no se utilizan los items correctos no se podrán ingresar los datos desde el archivo en python.
 
 * Ajuste: Asegurarse de que el item seleccionado soporta el datos al que sera sometido.
