@@ -1,1 +1,2 @@
 Al Ejecutar el codigo de python desde el dispositivo RaspberryPi, logramos visualizar la ventana diseñada en Qt designer:
+![Image](https://github.com/user-attachments/assets/b52e04e3-f8ba-445e-8cf6-6c615848d37f)
